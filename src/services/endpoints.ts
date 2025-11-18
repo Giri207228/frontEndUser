@@ -107,11 +107,17 @@ const endpoints = {
     login: '/api/auth/candidateLogin',
     register: '/api/auth/candidateSignup',
     
-    sendEmailOtp: '/api/auth/send-email-otp',
-    verifyEmailOtp: "/api/auth/verify-email-otp",
+    // sendEmailOtp: '/api/auth/send-email-otp',
+    // verifyEmailOtp: "/api/auth/verify-email-otp",
 
-    sendMobileOtp: "/api/auth/send-mobile-otp",
-    verifyMobileOtp: "/api/auth/verify-mobile-otp",
+    // sendMobileOtp: "/api/auth/send-mobile-otp",
+    // verifyMobileOtp: "/api/auth/verify-mobile-otp",
+
+    sendEmailOtp: '/api/api/auth/send-email-otp',
+    verifyEmailOtp: "/api/api/auth/verify-email-otp",
+
+    sendMobileOtp: "/api/api/auth/send-mobile-otp",
+    verifyMobileOtp: "/api/api/auth/verify-mobile-otp",
 
     // OTHER API endpoints (JobPost is at root /jobpost, others are /api/...)
     Syllabus: '/api/syllabus/upload',

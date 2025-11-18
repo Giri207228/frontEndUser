@@ -54,14 +54,27 @@ declare module "axios" {
 }
 
 
+// const httpClient = axios.create({
+//   baseURL: import.meta.env.VITE_API_BASE_URL || "http://103.168.19.113:8080/OTRAS_Demo",
+//  headers: {
+//     deviceType: "Web",
+//     "Content-Type": "application/json",
+//   },
+//   withCredentials: true, // ✅ Allow sending cookies if backend supports it
+// });
+
+// axios.js or httpClient setup file
 const httpClient = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL || "http://103.168.19.113:8080/OTRAS_Demo",
- headers: {
+  // ⭐ Change baseURL to only use the Vercel prefix /api ⭐
+  // The Vercel rewrite will map this to the correct IP:Port/OTRAS_Demo/
+  baseURL: "/api", 
+  headers: {
     deviceType: "Web",
     "Content-Type": "application/json",
   },
-  withCredentials: true, // ✅ Allow sending cookies if backend supports it
+  withCredentials: true,
 });
+// ... rest of the interceptors remain the same ...
 
 // 🧩 Request Interceptor
 httpClient.interceptors.request.use(
