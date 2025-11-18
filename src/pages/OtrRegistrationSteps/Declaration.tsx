@@ -5,7 +5,7 @@ import type { RootState } from "../../store";
 import { setOtrData } from "../../store/slice/OtruserData";
 import { toast } from "react-toastify";
 import { useNavigate } from "react-router-dom";
-
+import endpoints from "../../services/endpoints";
 /* -------------------------------------------------------------------------- */
 /* 🎯 1️⃣ Type Definitions (copied locally for self-contained setup) */
 /* -------------------------------------------------------------------------- */
@@ -172,7 +172,8 @@ const Declaration: React.FC<DeclarationProps> = ({
       //   payload,
       // );
       const res = await axios.post(
-  "/api/OTRAS_Demo/api/candidate/register",
+  // "/api/OTRAS_Demo/api/candidate/register",
+  endpoints.register, // <- Use the path from the endpoints file
   payload,
 );
 
