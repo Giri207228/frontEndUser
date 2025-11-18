@@ -45,8 +45,8 @@ const endpoints = {
 
     register: '/api/OTRAS_Demo/api/auth/candidateSignup',
  
-    sendEmailOtp: '/api/OTRAS_Demo/api/auth/send-email-otp',
-
+    //sendEmailOtp: '/api/OTRAS_Demo/api/auth/send-email-otp',
+sendEmailOtp: '/api/auth/send-email-otp',
     verifyEmailOtp: "/api/OTRAS_Demo/api/auth/verify-email-otp",
  
     sendMobileOtp: "/api/OTRAS_Demo/api/auth/send-mobile-otp",
