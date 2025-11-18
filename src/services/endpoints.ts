@@ -42,7 +42,7 @@ const endpoints = {
     // AUTH endpoints - remove 'api/' prefix since backend handles it
     login: '/backend/auth/candidateLogin',
     register: '/backend/auth/candidateSignup',
-    sendEmailOtp: '/backend/auth/send-email-otp',
+    sendEmailOtp: '/backend/api/auth/send-email-otp',
     verifyEmailOtp: "/backend/auth/verify-email-otp",
     sendMobileOtp: "/backend/auth/send-mobile-otp",
     verifyMobileOtp: "/backend/auth/verify-mobile-otp",
