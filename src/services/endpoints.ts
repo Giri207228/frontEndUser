@@ -39,12 +39,12 @@
 
 const endpoints = {
     // AUTH endpoints - remove 'api/' prefix since backend handles it
-    login: '/backend/auth/candidateLogin',
-    register: '/backend/auth/candidateSignup',
-    sendEmailOtp: '/backend/auth/send-email-otp',
-    verifyEmailOtp: "/backend/auth/verify-email-otp",
-    sendMobileOtp: "/backend/auth/send-mobile-otp",
-    verifyMobileOtp: "/backend/auth/verify-mobile-otp",
+    login: '/backend/api/auth/candidateLogin',
+    register: '/backend/api/auth/candidateSignup',
+    sendEmailOtp: '/backend/api/auth/send-email-otp',
+    verifyEmailOtp: "/backend/api/auth/verify-email-otp",
+    sendMobileOtp: "/backend/api/auth/send-mobile-otp",
+    verifyMobileOtp: "/backend/api/auth/verify-mobile-otp",
     
     // SYLLABUS endpoints
     Syllabus: '/backend/syllabus/upload',
