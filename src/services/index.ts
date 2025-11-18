@@ -55,7 +55,7 @@ declare module "axios" {
 
 
 const httpClient = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL || "http://10.10.22.29:8069",
+  baseURL: import.meta.env.VITE_API_BASE_URL || "http://103.168.19.113:8080/OTRAS_Demo",
  headers: {
     deviceType: "Web",
     "Content-Type": "application/json",

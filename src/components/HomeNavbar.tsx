@@ -27,6 +27,7 @@ const HomeNavbar: React.FC = () => {
   const otrId = localStorage.getItem("otrNumber");
   console.log(otrId)
 
+  console.log(otrCondidateId)
  useEffect(() => {
   const fetchUserData = async () => {
     try {
