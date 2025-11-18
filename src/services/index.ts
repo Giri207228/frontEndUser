@@ -67,7 +67,7 @@ const httpClient = axios.create({
   // ⭐ CRITICAL CHANGE: Set baseURL to the new Vercel proxy prefix ⭐
   // Axios will prepend '/backend' to all endpoint paths.
   // The Vercel rewrite will then map this to the correct IP:Port/OTRAS_Demo/
-  baseURL: "/backend", 
+  baseURL: '', 
   
   headers: {
     deviceType: "Web",

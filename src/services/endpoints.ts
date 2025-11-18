@@ -113,11 +113,11 @@ const endpoints = {
     // sendMobileOtp: "/api/auth/send-mobile-otp",
     // verifyMobileOtp: "/api/auth/verify-mobile-otp",
 
-    sendEmailOtp: '/api/api/auth/send-email-otp',
-    verifyEmailOtp: "/api/api/auth/verify-email-otp",
+  sendEmailOtp: '/backend/api/auth/send-email-otp',
+    verifyEmailOtp: "/backend/api/auth/verify-email-otp",
 
-    sendMobileOtp: "/api/api/auth/send-mobile-otp",
-    verifyMobileOtp: "/api/api/auth/verify-mobile-otp",
+    sendMobileOtp: "/backend/api/auth/send-mobile-otp",
+    verifyMobileOtp: "/backend/api/auth/verify-mobile-otp",
 
     // OTHER API endpoints (JobPost is at root /jobpost, others are /api/...)
     Syllabus: '/api/syllabus/upload',
@@ -151,3 +151,4 @@ const endpoints = {
     getStudentResults: "/examAssignment/getResultByRollNo?examRollNo=",
 }
 export default endpoints;
+

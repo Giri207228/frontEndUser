@@ -5,8 +5,8 @@
 {
   "rewrites": [
     {
-      "source": "/api/:path*",
-      "destination": "http://103.168.19.113:8080/OTRAS_Demo/:path*" 
+      "source": "/backend/:path*",
+      "destination": "http://103.168.19.113:8080/OTRAS_Demo/:path*"
     }
   ]
 }
