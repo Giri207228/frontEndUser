@@ -63,11 +63,12 @@ declare module "axios" {
 //   withCredentials: true, // ✅ Allow sending cookies if backend supports it
 // });
 
-// axios.js or httpClient setup file
 const httpClient = axios.create({
-  // ⭐ Change baseURL to only use the Vercel prefix /api ⭐
-  // The Vercel rewrite will map this to the correct IP:Port/OTRAS_Demo/
-  baseURL: "/api", 
+  // ⭐ CRITICAL CHANGE: Set baseURL to the new Vercel proxy prefix ⭐
+  // Axios will prepend '/backend' to all endpoint paths.
+  // The Vercel rewrite will then map this to the correct IP:Port/OTRAS_Demo/
+  baseURL: "/backend", 
+  
   headers: {
     deviceType: "Web",
     "Content-Type": "application/json",

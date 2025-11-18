@@ -103,30 +103,28 @@
 
  
 const endpoints = {
-    // AUTH endpoints (All must start with /api/auth or similar, NO /OTRAS_Demo)
+    // ❌ OLD: login: '/backend/api/auth/candidateLogin', 
+    // ✅ NEW: login: '/api/auth/candidateLogin', (Axios prepends /backend)
+
+    // AUTH endpoints (Axios baseURL: /backend)
     login: '/api/auth/candidateLogin',
     register: '/api/auth/candidateSignup',
     
-    // sendEmailOtp: '/api/auth/send-email-otp',
-    // verifyEmailOtp: "/api/auth/verify-email-otp",
+    sendEmailOtp: '/api/auth/send-email-otp',
+    verifyEmailOtp: "/api/auth/verify-email-otp",
 
-    // sendMobileOtp: "/api/auth/send-mobile-otp",
-    // verifyMobileOtp: "/api/auth/verify-mobile-otp",
+    sendMobileOtp: "/api/auth/send-mobile-otp",
+    verifyMobileOtp: "/api/auth/verify-mobile-otp",
 
-    sendEmailOtp: '/api/api/auth/send-email-otp',
-    verifyEmailOtp: "/api/api/auth/verify-email-otp",
-
-    sendMobileOtp: "/api/api/auth/send-mobile-otp",
-    verifyMobileOtp: "/api/api/auth/verify-mobile-otp",
-
-    // OTHER API endpoints (JobPost is at root /jobpost, others are /api/...)
+    // OTHER API endpoints (JobPost is often mapped without an initial /api)
     Syllabus: '/api/syllabus/upload',
     uploadPQP: '/api/pqp/pqpupload',
     uploadAnswer: '/api/answerkey/uploadbyAnswer',
     uploadResult: '/api/result/Resultupload',
     uploadCutoff: '/api/cutoff/upload',
     
-    createJobpost: '/jobpost/create', // Assuming jobpost controller is mapped directly at /jobpost
+    // Check your Spring mappings for these:
+    createJobpost: '/jobpost/create', 
     getJobNotification: '/jobpost/search?jobCategory=', 
 
     getAllSyllabus: "/api/syllabus/GetAllSyllabus",
