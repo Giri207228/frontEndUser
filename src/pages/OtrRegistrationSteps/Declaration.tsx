@@ -166,11 +166,17 @@ const Declaration: React.FC<DeclarationProps> = ({
       }
 
       // ✅ API call
+      // const res = await axios.post(
+      //  // "https://otrasfinalbackend-31829298905.europe-west1.run.app/api/candidate/register",
+      //    "http://103.168.19.113:8080/OTRAS_Demo/api/candidate/register",
+      //   payload,
+      // );
       const res = await axios.post(
-       // "https://otrasfinalbackend-31829298905.europe-west1.run.app/api/candidate/register",
-         "http://103.168.19.113:8080/OTRAS_Demo/api/candidate/register",
-        payload,
-      );
+  "/api/OTRAS_Demo/api/candidate/register",
+  payload,
+);
+
+ 
       navigate('/home')
       console.log("✅ API Success:", res.data);
       toast.success('Registration submitted successfully!')
