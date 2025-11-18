@@ -113,10 +113,10 @@ const endpoints = {
     // sendMobileOtp: "/api/auth/send-mobile-otp",
     // verifyMobileOtp: "/api/auth/verify-mobile-otp",
 
-  sendEmailOtp: '/backend/api/auth/send-email-otp',
+  sendEmailOtp: '/backend/auth/send-email-otp',
     verifyEmailOtp: "/backend/api/auth/verify-email-otp",
 
-    sendMobileOtp: "/backend/api/auth/send-mobile-otp",
+    sendMobileOtp: "/backend/auth/send-mobile-otp",
     verifyMobileOtp: "/backend/api/auth/verify-mobile-otp",
 
     // OTHER API endpoints (JobPost is at root /jobpost, others are /api/...)
