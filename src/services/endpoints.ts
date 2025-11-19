@@ -37,6 +37,7 @@
 
 // export default endpoints
 
+//endpoints
 
 const endpoints = {
     login: '/api/auth/candidateLogin',
