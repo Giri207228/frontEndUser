@@ -42,6 +42,7 @@
 const endpoints = {
     login: '/api/auth/candidateLogin',
     register: '/api/auth/candidateSignup',
+    candidateOTR:'/api/candidate/register',
     sendEmailOtp: '/api/auth/send-email-otp',
     verifyEmailOtp: '/api/auth/verify-email-otp',
     sendMobileOtp: '/api/auth/send-mobile-otp',

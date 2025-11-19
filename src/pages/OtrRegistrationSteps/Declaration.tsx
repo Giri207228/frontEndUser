@@ -173,7 +173,7 @@ const Declaration: React.FC<DeclarationProps> = ({
       // );
       const res = await axios.post(
   // "/api/OTRAS_Demo/api/candidate/register",
-  endpoints.register, // <- Use the path from the endpoints file
+  endpoints.candidateOTR, // <- Use the path from the endpoints file
   payload,
 );
 

@@ -1,6 +1,4 @@
 
-
-
 import axios from "axios";
 
 // 🔹 Extend Axios config to include custom `requiresAuth`
