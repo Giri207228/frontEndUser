@@ -1,47 +1,4 @@
-// import axios from "axios";
 
-// declare module "axios" {
-//   export interface AxiosRequestConfig {
-//     requiresAuth?: boolean;
-//   }
-// }
-
-// const httpClient = axios.create({
-//   baseURL: import.meta.env.VITE_API_BASE_URL,
-
-//   // baseURL: "https://otrasfinalbackend-31829298905.europe-west1.run.app/",
-//   // baseURL: "http://localhost:8068/",
-//   headers: {
-//     deviceType: "Web",
-//   },
-//   // timeout: 30000,
-// });
-
-// httpClient.interceptors.request.use(
-//   (config) => {
-//     // ✅ Only proceed if requiresAuth is true
-//     if (config.requiresAuth) {
-//       const token = localStorage.getItem("token");
-
-//       // ✅ Add Authorization header only if token exists
-//       if (token) {
-//         config.headers["Authorization"] = `Bearer ${token}`;
-//       } else {
-//         console.warn("⚠️ No token found in localStorage. Request may be unauthorized.");
-//       }
-//     }
-
-//     // ✅ Handle FormData (if uploading files)
-//     if (config.data instanceof FormData) {
-//       config.headers["Content-Type"] = "multipart/form-data";
-//     }
-
-//     return config;
-//   },
-//   (error) => Promise.reject(error)
-// );
-
-// export default httpClient;
 
 
 import axios from "axios";
@@ -52,16 +9,24 @@ declare module "axios" {
     requiresAuth?: boolean;
   }
 }
-
-
 const httpClient = axios.create({
-  baseURL: import.meta.env.VITE_API_BASE_URL || "http://103.168.19.113:8080/OTRAS_Demo",
- headers: {
+  baseURL: "/", // ✅ Use relative paths like admin side
+  headers: {
     deviceType: "Web",
     "Content-Type": "application/json",
   },
-  withCredentials: true, // ✅ Allow sending cookies if backend supports it
+  timeout: 30000,
 });
+
+// const httpClient = axios.create({
+//   baseURL: import.meta.env.VITE_API_BASE_URL || "http://103.168.19.113:8080/OTRAS_Demo",
+//  headers: {
+//     deviceType: "Web",
+//     "Content-Type": "application/json",
+//   },
+//   withCredentials: true, // ✅ Allow sending cookies if backend supports it
+// });
+
 
 // 🧩 Request Interceptor
 httpClient.interceptors.request.use(
